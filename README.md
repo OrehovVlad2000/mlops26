@@ -3,7 +3,8 @@
 Курсовой проект ML/DLOps · Inside Airbnb.
 
 Текущий этап: чтение данных из S3 с переходом на локальную копию
-при сбое доступа или сети (`01_read_data.ipynb`).
+при сбое доступа или сети (`01_read_data.ipynb`) и обучение модели 
+(`02_training.ipynb`).
 
 ## Данные
 
@@ -26,10 +27,29 @@ mlops26/
 ├── data/
 ├── models/
 ├── 01_read_data.ipynb
+├── 02_training.ipynb
 ├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
+
+## Обучение модели
+
+Ноутбук `02_training.ipynb`. Данные читаются напрямую из S3 через boto3.
+
+- Задача: регрессия, целевая переменная `price`.
+- Удаляются столбцы `listing_id` и `snapshot_date` (одна дата на все строки).
+- Удаляются объявления с ценой выше 99-го процентиля.
+- Разделение train/test: 80/20, `random_state=42`.
+- Пропуски в числовых признаках заполняются медианой по train.
+- Модель: `CatBoostRegressor`, обучается на `log1p(price)`.
+
+Метрики на тестовой выборке:
+
+| Модель | MAE | RMSE | R2 |
+| --- | --- | --- | --- |
+| Baseline (медиана) | 109.474 | 171.180 | -0.083 |
+| CatBoost (log price) | 62.086 | 103.393 | 0.605 |
 
 ## Окружение
 
@@ -48,7 +68,7 @@ pip install -r requirements.txt
 ```bash
 conda create -n mlops26 python=3.12 -y
 conda activate mlops26
-conda install jupyterlab ipykernel pandas boto3 python-dotenv -y
+conda install jupyterlab ipykernel pandas boto3 python-dotenv scikit-learn catboost -y
 python -m ipykernel install --user --name mlops26 --display-name "mlops26"
 ```
 

@@ -25,3 +25,6 @@ models/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Логи обучения CatBoost
+catboost_info/
