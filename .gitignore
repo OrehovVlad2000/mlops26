@@ -1,0 +1,27 @@
+# Окружения
+.venv/
+venv/
+env/
+
+# Секреты
+.env
+*.pem
+*.key
+
+# Кэш и временные файлы
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.log
+*.tmp
+
+# Данные и модели
+data/
+models/
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
