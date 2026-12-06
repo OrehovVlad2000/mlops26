@@ -1,0 +1,18 @@
+services:
+  train:
+    build:
+      context: .
+      dockerfile: train.Dockerfile
+    env_file:
+      - .env
+    environment:
+      S3_BUCKET: mlops26-course-bucket
+      S3_KEY: prepared/train.csv
+      S3_ENDPOINT: https://storage.yandexcloud.net
+      S3_REGION: ru-central1
+      MODEL_PATH: /app/models/model.pkl
+    volumes:
+      - model_data:/app/models
+
+volumes:
+  model_data:
