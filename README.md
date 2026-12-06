@@ -28,6 +28,7 @@ mlops26/
 ├── models/
 ├── 01_read_data.ipynb
 ├── 02_training.ipynb
+├── 03_pipeline.ipynb
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -50,6 +51,21 @@ mlops26/
 | --- | --- | --- | --- |
 | Baseline (медиана) | 109.474 | 171.180 | -0.083 |
 | CatBoost (log price) | 62.086 | 103.393 | 0.605 |
+
+## Pipeline
+
+Ноутбук `03_pipeline.ipynb` объединяет предобработку признаков и модель в один `sklearn.pipeline.Pipeline`.
+
+- Данные, удаление выбросов по цене (выше 99-го процентиля) и разделение на train/test (80/20, `random_state=42`) такие же, как в `02_training.ipynb`.
+- `ColumnTransformer` нужен, потому что признаки разных типов обрабатываются по-разному: в числовых пропуски заполняются медианой (`SimpleImputer`), категориальные передаются без изменений, так как CatBoost кодирует их сам.
+- `TransformedTargetRegressor` обучает `CatBoostRegressor` на `log1p(price)` и возвращает предсказания в исходной шкале через `expm1`.
+- Все преобразования обучаются только на train.
+- Обученный Pipeline сохраняется через `pickle` в `models/model.pkl`. Файл создаётся при запуске ноутбука и не хранится в репозитории (`models/` в `.gitignore`).
+- Pipeline загружается из `models/model.pkl` и делает предсказания без повторного обучения; они совпадают с предсказаниями до сохранения.
+
+| Модель | MAE | RMSE | R2 |
+|---|---|---|---|
+| Pipeline (CatBoost, log price) | 62.086 | 103.393 | 0.605 |
 
 ## Окружение
 
