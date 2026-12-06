@@ -1,0 +1,10 @@
+.venv/
+.env
+.git/
+.idea/
+data/
+models/
+catboost_info/
+__pycache__/
+.ipynb_checkpoints/
+*.ipynb

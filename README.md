@@ -3,8 +3,9 @@
 Курсовой проект ML/DLOps · Inside Airbnb.
 
 Текущий этап: чтение данных из S3 с переходом на локальную копию
-при сбое доступа или сети (`01_read_data.ipynb`) и обучение модели 
-(`02_training.ipynb`).
+при сбое доступа или сети (`01_read_data.ipynb`), обучение модели
+(`02_training.ipynb`), sklearn Pipeline (`03_pipeline.ipynb`)
+и обучение в Docker (`train.py`, `train.Dockerfile`, `compose.yaml`).
 
 ## Данные
 
@@ -29,7 +30,11 @@ mlops26/
 ├── 01_read_data.ipynb
 ├── 02_training.ipynb
 ├── 03_pipeline.ipynb
+├── train.py
+├── train.Dockerfile
+├── compose.yaml
 ├── requirements.txt
+├── .dockerignore
 ├── .gitignore
 └── README.md
 ```
@@ -66,6 +71,24 @@ mlops26/
 | Модель | MAE | RMSE | R2 |
 |---|---|---|---|
 | Pipeline (CatBoost, log price) | 62.086 | 103.393 | 0.605 |
+
+## Обучение в Docker
+
+Скрипт `train.py` повторяет `03_pipeline.ipynb`: читает данные из S3, удаляет выбросы, обучает Pipeline, выводит метрики MAE, RMSE и R2 и сохраняет Pipeline в `model.pkl`.
+
+- `train.Dockerfile`: образ на основе `python:3.12-slim`, зависимости ставятся из `requirements.txt`, при запуске выполняется `python train.py`.
+- `compose.yaml`: сервис `train`, модель сохраняется в Docker volume `model_data` (путь в контейнере `/app/models/model.pkl`).
+- `.dockerignore`: `.env`, `.venv`, `data/`, `models/` и другие лишние файлы не попадают в сборку.
+
+Переменные окружения сервиса `train`:
+
+| Переменная | Откуда берётся |
+| --- | --- |
+| `access_key`, `secret_key` | файл `.env` (через `env_file`), в образ и `compose.yaml` не попадают |
+| `S3_BUCKET`, `S3_KEY`, `S3_ENDPOINT`, `S3_REGION` | `compose.yaml` |
+| `MODEL_PATH` | `compose.yaml` |
+
+Метрики на тестовой выборке совпадают с `03_pipeline.ipynb`: MAE 62.086, RMSE 103.393, R2 0.605.
 
 ## Окружение
 
@@ -128,3 +151,18 @@ jupyter lab
 
 При ошибке доступа к S3 ноутбук выводит тип ошибки и читает локальную копию
 `data/train.csv`.
+
+### Docker
+
+Нужен запущенный Docker и файл `.env` с ключами в корне проекта.
+
+```bash
+docker compose build train
+docker compose up train
+```
+
+Контейнер завершается с кодом 0. Проверить модель в volume:
+
+```bash
+docker run --rm -v mlops26_model_data:/models python:3.12-slim ls -l /models
+```
