@@ -4,8 +4,9 @@
 
 Текущий этап: чтение данных из S3 с переходом на локальную копию
 при сбое доступа или сети (`01_read_data.ipynb`), обучение модели
-(`02_training.ipynb`), sklearn Pipeline (`03_pipeline.ipynb`)
-и обучение в Docker (`train.py`, `train.Dockerfile`, `compose.yaml`).
+(`02_training.ipynb`), sklearn Pipeline (`03_pipeline.ipynb`),
+обучение в Docker (`train.py`, `train.Dockerfile`) и API для предсказаний
+(`api.py`, `api.Dockerfile`), запускаемые через `compose.yaml`.
 
 ## Данные
 
@@ -32,6 +33,8 @@ mlops26/
 ├── 03_pipeline.ipynb
 ├── train.py
 ├── train.Dockerfile
+├── api.py
+├── api.Dockerfile
 ├── compose.yaml
 ├── requirements.txt
 ├── .dockerignore
@@ -89,6 +92,27 @@ mlops26/
 | `MODEL_PATH` | `compose.yaml` |
 
 Метрики на тестовой выборке совпадают с `03_pipeline.ipynb`: MAE 62.086, RMSE 103.393, R2 0.605.
+
+## API
+
+Приложение FastAPI в `api.py`. При старте загружает обученный Pipeline из `model.pkl` (без обучения), путь задаётся переменной `MODEL_PATH`.
+
+- `POST /predict` принимает JSON с признаками объявления и возвращает предсказанную цену: `{"price": ...}`.
+- Поля запроса: `latitude`, `longitude`, `accommodates`, `bathrooms`, `bedrooms`, `beds`, `minimum_nights`, `neighbourhood_cleansed`, `property_type`, `room_type`. Поля `bathrooms`, `bedrooms`, `beds`, `minimum_nights` необязательные: пропуски заполняет Pipeline.
+- `api.Dockerfile`: образ на основе `python:3.12-slim`, зависимости из `requirements.txt`, запуск через `uvicorn` на порту 8000.
+- В `compose.yaml` сервис `api` подключает тот же volume `model_data` (только чтение), пробрасывает порт `8000:8000` и запускается после успешного завершения `train` (`depends_on` с `condition: service_completed_successfully`).
+
+Пример запроса:
+
+```json
+{"latitude":51.43411,"longitude":-0.16102,"accommodates":2,"bathrooms":1.0,"bedrooms":1.0,"beds":1.0,"minimum_nights":1.0,"neighbourhood_cleansed":"Wandsworth","property_type":"Entire serviced apartment","room_type":"Entire home/apt"}
+```
+
+Ответ:
+
+```json
+{"price": 155.6}
+```
 
 ## Окружение
 
@@ -157,11 +181,18 @@ jupyter lab
 Нужен запущенный Docker и файл `.env` с ключами в корне проекта.
 
 ```bash
-docker compose build train
-docker compose up train
+docker compose up --build
 ```
 
-Контейнер завершается с кодом 0. Проверить модель в volume:
+Сначала выполняется сервис `train`: он обучает модель, сохраняет `model.pkl` в volume и завершается с кодом 0. После этого запускается `api`. Запрос можно отправить через страницу `http://127.0.0.1:8000/docs`: `POST /predict` → Try it out → Execute.
+
+Остановка:
+
+```bash
+docker compose down
+```
+
+Проверить модель в volume:
 
 ```bash
 docker run --rm -v mlops26_model_data:/models python:3.12-slim ls -l /models
