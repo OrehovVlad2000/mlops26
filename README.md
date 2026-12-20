@@ -2,12 +2,12 @@
 
 Курсовой проект ML/DLOps · Inside Airbnb.
 
-Текущий этап: чтение данных из S3 с переходом на локальную копию
-при сбое доступа или сети (`01_read_data.ipynb`), обучение модели
-(`02_training.ipynb`), sklearn Pipeline (`03_pipeline.ipynb`),
-обучение в Docker (`train.py`, `train.Dockerfile`) и API для предсказаний
-(`api.py`, `api.Dockerfile`), запускаемые через `compose.yaml`, 
-а также трекинг экспериментов в MLflow (`04_mlflow.ipynb`).
+Текущий этап:
+- чтение данных из S3 с переходом на локальную копию при сбое доступа или сети (`01_read_data.ipynb`);
+- обучение модели (`02_training.ipynb`) и sklearn Pipeline (`03_pipeline.ipynb`);
+- обучение в Docker (`train.py`, `train.Dockerfile`) и API для предсказаний (`api.py`, `api.Dockerfile`) через `compose.yaml`;
+- трекинг экспериментов в MLflow (`04_mlflow.ipynb`);
+- автотесты на `pytest` (`tests/`).
 
 ## Данные
 
@@ -41,7 +41,13 @@ mlops26/
 ├── requirements.txt
 ├── .dockerignore
 ├── .gitignore
-└── README.md
+├── README.md
+├── pytest.ini
+└── tests/
+    ├── conftest.py
+    ├── test_data.py
+    ├── test_pipeline.py
+    └── test_api.py
 ```
 
 ## Обучение модели
@@ -129,6 +135,21 @@ mlops26/
 | `catboost_depth8` | 1000 | 0.05 | 8 | 61.776 | 102.365 | 0.613 |
 | `catboost_iter1500_lr003` | 1500 | 0.03 | 6 | 62.052 | 102.944 | 0.608 |
 | `catboost_base` | 1000 | 0.05 | 6 | 62.086 | 103.393 | 0.605 |
+
+## Тестирование
+
+Автотесты на `pytest` лежат в папке `tests/` и запускаются локально без реального доступа к S3, полного обучения и работающего Docker API.
+
+- `tests/conftest.py` — общий небольшой набор данных (20 строк + выброс) и быстро обученный Pipeline (10 итераций).
+- `tests/test_data.py` — тест чтения CSV через `read_s3_csv` с mock-клиентом S3 и тест `prepare_data` (удаление выброса и разделение признаков).
+- `tests/test_pipeline.py` — тест заполнения пропусков медианой в `ColumnTransformer`, проверки количества и значений предсказаний, а также сохранения и загрузки Pipeline через `pickle` с совпадением предсказаний.
+- `tests/test_api.py` — тест `POST /predict` через `fastapi.testclient.TestClient` (валидный запрос возвращает `200` и `price`, некорректный — `422`).
+
+Запуск из корня проекта:
+
+```bash
+pytest
+```
 
 ## Окружение
 
