@@ -8,6 +8,7 @@
 - обучение в Docker (`train.py`, `train.Dockerfile`) и API для предсказаний (`api.py`, `api.Dockerfile`) через `compose.yaml`;
 - трекинг экспериментов в MLflow (`04_mlflow.ipynb`);
 - автотесты на `pytest` (`tests/`).
+- CI на GitHub Actions (`.github/workflows/tests.yml`).
 
 ## Данные
 
@@ -27,6 +28,9 @@ CSV-файл хранится в S3.
 
 ```
 mlops26/
+├── .github/
+│   └── workflows/
+│       └── tests.yml
 ├── data/
 ├── models/
 ├── 01_read_data.ipynb
@@ -150,6 +154,14 @@ mlops26/
 ```bash
 pytest
 ```
+
+## CI (GitHub Actions)
+
+Workflow `.github/workflows/tests.yml` запускается автоматически при каждом `push` и `pull_request`.
+
+- Использует runner `ubuntu-latest` и Python `3.12`.
+- Устанавливает зависимости из `requirements.txt` и запускает `pytest -v`.
+- Работает без Docker, S3-секретов, MLflow-сервера и полного обучения модели.
 
 ## Окружение
 
