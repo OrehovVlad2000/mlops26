@@ -6,7 +6,8 @@
 при сбое доступа или сети (`01_read_data.ipynb`), обучение модели
 (`02_training.ipynb`), sklearn Pipeline (`03_pipeline.ipynb`),
 обучение в Docker (`train.py`, `train.Dockerfile`) и API для предсказаний
-(`api.py`, `api.Dockerfile`), запускаемые через `compose.yaml`.
+(`api.py`, `api.Dockerfile`), запускаемые через `compose.yaml`, 
+а также трекинг экспериментов в MLflow (`04_mlflow.ipynb`).
 
 ## Данные
 
@@ -31,6 +32,7 @@ mlops26/
 ├── 01_read_data.ipynb
 ├── 02_training.ipynb
 ├── 03_pipeline.ipynb
+├── 04_mlflow.ipynb
 ├── train.py
 ├── train.Dockerfile
 ├── api.py
@@ -113,6 +115,20 @@ mlops26/
 ```json
 {"price": 155.6}
 ```
+
+## MLflow
+
+Ноутбук `04_mlflow.ipynb` подключает `mlflow` как Python-библиотеку к обучению Pipeline, переиспользуя `read_s3_csv`, `prepare_data` и `build_pipeline` из `train.py`.
+
+- Эксперимент `mlops26-airbnb` записывается локально (`mlflow.db` и `mlruns/`, оба в `.gitignore`).
+- Для каждого запуска логируются гиперпараметры (`iterations`, `learning_rate`, `depth`), метрики на тестовой выборке (`MAE`, `RMSE`, `R2`) и обученный Pipeline как артефакт (`mlflow.sklearn.log_model`, формат `pickle`).
+- Сравнение запусков выводится в ноутбуке через `mlflow.search_runs()`, отсортировано по `MAE`:
+
+| Запуск | iterations | learning_rate | depth | MAE | RMSE | R2 |
+|---|---|---|---|---|---|---|
+| `catboost_depth8` | 1000 | 0.05 | 8 | 61.776 | 102.365 | 0.613 |
+| `catboost_iter1500_lr003` | 1500 | 0.03 | 6 | 62.052 | 102.944 | 0.608 |
+| `catboost_base` | 1000 | 0.05 | 6 | 62.086 | 103.393 | 0.605 |
 
 ## Окружение
 

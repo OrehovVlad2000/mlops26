@@ -28,3 +28,7 @@ Thumbs.db
 
 # Логи обучения CatBoost
 catboost_info/
+
+# MLflow
+mlruns/
+mlflow.db
