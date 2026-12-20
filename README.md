@@ -9,6 +9,7 @@
 - трекинг экспериментов в MLflow (`04_mlflow.ipynb`);
 - автотесты на `pytest` (`tests/`).
 - CI на GitHub Actions (`.github/workflows/tests.yml`).
+- локальное Streamlit-приложение для анализа предсказаний (`app.py`, `sample_predictions/`).
 
 ## Данные
 
@@ -31,6 +32,10 @@ mlops26/
 ├── .github/
 │   └── workflows/
 │       └── tests.yml
+├── app.py
+├── sample_predictions/
+│   ├── baseline_predictions.csv
+│   └── new_predictions.csv
 ├── data/
 ├── models/
 ├── 01_read_data.ipynb
@@ -162,6 +167,20 @@ Workflow `.github/workflows/tests.yml` запускается автоматич
 - Использует runner `ubuntu-latest` и Python `3.12`.
 - Устанавливает зависимости из `requirements.txt` и запускает `pytest -v`.
 - Работает без Docker, S3-секретов, MLflow-сервера и полного обучения модели.
+
+## Streamlit
+
+Файл `app.py` — локальное Streamlit-приложение для анализа результатов инференса без обращения к S3, Docker и API.
+
+- Поддерживает загрузку CSV-файлов для базовой и новой выборок через боковую панель (по умолчанию открываются примеры из `sample_predictions/`).
+- Показывает число объектов, ключевые метрики с дельтой (`Среднее`, `Медиана`, `95-й перцентиль`) и сводную таблицу статистик для базовой и новой выборок.
+- Строит визуализации для сравнения распределений: наложенную гистограмму с медианами, boxplot и среднюю предсказанную цену по `room_type`.
+
+Запуск из корня проекта:
+
+```bash
+streamlit run app.py
+```
 
 ## Окружение
 
