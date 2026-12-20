@@ -1,0 +1,568 @@
+room_type,neighbourhood_cleansed,accommodates,predicted_price
+Entire home/apt,Merton,3,153.03
+Entire home/apt,Tower Hamlets,7,217.84
+Private room,Ealing,2,95.81
+Entire home/apt,Ealing,5,220.5
+Private room,Haringey,2,73.94
+Private room,Richmond upon Thames,3,96.96
+Entire home/apt,Haringey,3,133.99
+Entire home/apt,Tower Hamlets,3,177.16
+Private room,Lambeth,4,111.09
+Entire home/apt,Westminster,5,528.81
+Entire home/apt,Hammersmith and Fulham,5,205.38
+Private room,Hackney,3,99.32
+Private room,Lambeth,3,97.29
+Entire home/apt,Bromley,9,236.9
+Private room,Westminster,2,102.5
+Entire home/apt,Wandsworth,8,448.43
+Entire home/apt,Hammersmith and Fulham,5,311.29
+Entire home/apt,Lewisham,5,175.9
+Entire home/apt,City of London,3,270.97
+Entire home/apt,Westminster,3,197.67
+Entire home/apt,Camden,4,231.75
+Private room,Southwark,3,86.39
+Entire home/apt,Kingston upon Thames,3,154.87
+Entire home/apt,Westminster,3,179.42
+Entire home/apt,Barnet,7,189.4
+Entire home/apt,Tower Hamlets,7,238.43
+Entire home/apt,Richmond upon Thames,9,336.47
+Entire home/apt,Kingston upon Thames,5,176.53
+Entire home/apt,Greenwich,5,244.92
+Entire home/apt,Islington,5,283.88
+Entire home/apt,Kensington and Chelsea,10,888.1
+Entire home/apt,Camden,4,193.9
+Entire home/apt,Redbridge,5,171.21
+Private room,Redbridge,2,70.32
+Entire home/apt,Hammersmith and Fulham,2,112.76
+Entire home/apt,Kensington and Chelsea,7,288.25
+Entire home/apt,Haringey,3,151.41
+Entire home/apt,Barking and Dagenham,5,143.06
+Private room,Ealing,3,78.8
+Entire home/apt,Tower Hamlets,4,143.88
+Entire home/apt,Lambeth,3,168.34
+Private room,Bromley,4,84.63
+Entire home/apt,Islington,3,149.58
+Private room,Barking and Dagenham,3,88.1
+Entire home/apt,Bromley,3,159.96
+Private room,Harrow,3,77.22
+Entire home/apt,Barnet,6,254.49
+Private room,Merton,3,102.54
+Private room,Westminster,3,138.24
+Private room,Croydon,2,68.41
+Entire home/apt,Havering,4,187.58
+Entire home/apt,Lewisham,7,280.63
+Private room,Lambeth,3,88.95
+Private room,Camden,2,111.74
+Entire home/apt,Westminster,7,688.58
+Entire home/apt,Brent,10,651.64
+Entire home/apt,Brent,7,295.54
+Entire home/apt,Ealing,4,168.61
+Entire home/apt,Westminster,5,208.26
+Private room,Camden,3,92.85
+Entire home/apt,Kingston upon Thames,5,211.42
+Entire home/apt,Kensington and Chelsea,6,336.87
+Entire home/apt,Newham,5,213.29
+Private room,Tower Hamlets,3,97.81
+Entire home/apt,Waltham Forest,3,125.18
+Entire home/apt,Croydon,5,176.98
+Entire home/apt,Ealing,3,149.13
+Private room,Harrow,2,66.45
+Private room,Haringey,3,93.81
+Entire home/apt,Wandsworth,7,435.97
+Entire home/apt,Hackney,5,281.03
+Entire home/apt,Hounslow,3,151.4
+Private room,Westminster,2,150.43
+Entire home/apt,Westminster,7,386.24
+Private room,Brent,2,69.43
+Entire home/apt,City of London,4,199.57
+Entire home/apt,Hammersmith and Fulham,3,174.23
+Private room,Brent,5,112.15
+Entire home/apt,Lambeth,5,149.87
+Private room,Newham,2,73.65
+Entire home/apt,Kensington and Chelsea,4,274.83
+Private room,Camden,3,92.24
+Entire home/apt,Hammersmith and Fulham,7,278.96
+Entire home/apt,Kensington and Chelsea,7,482.51
+Private room,Islington,3,99.87
+Entire home/apt,Kensington and Chelsea,2,167.21
+Entire home/apt,Hammersmith and Fulham,5,350.18
+Entire home/apt,Camden,6,282.8
+Entire home/apt,Westminster,9,369.91
+Entire home/apt,Wandsworth,3,170.18
+Entire home/apt,Camden,3,181.47
+Private room,Westminster,3,144.1
+Entire home/apt,Camden,5,249.87
+Entire home/apt,Westminster,7,506.5
+Private room,Haringey,3,92.21
+Private room,Lambeth,3,115.49
+Entire home/apt,Kensington and Chelsea,3,224.44
+Entire home/apt,Westminster,7,414.5
+Entire home/apt,Camden,6,391.74
+Entire home/apt,Westminster,5,187.04
+Entire home/apt,Westminster,6,329.19
+Entire home/apt,Westminster,6,311.35
+Entire home/apt,Kensington and Chelsea,4,324.0
+Private room,Haringey,4,116.32
+Entire home/apt,Camden,5,265.83
+Entire home/apt,Waltham Forest,3,126.84
+Entire home/apt,Camden,9,276.03
+Entire home/apt,Lambeth,5,184.61
+Entire home/apt,Westminster,7,626.51
+Private room,Greenwich,2,79.79
+Entire home/apt,Islington,3,193.35
+Private room,Lambeth,2,88.96
+Entire home/apt,Westminster,7,463.6
+Entire home/apt,Camden,7,574.39
+Entire home/apt,Westminster,9,795.0
+Entire home/apt,Tower Hamlets,3,178.51
+Entire home/apt,Southwark,3,192.43
+Entire home/apt,Hackney,3,163.01
+Private room,Lambeth,5,95.53
+Private room,Hackney,3,98.13
+Private room,Islington,2,115.4
+Private room,Camden,3,106.61
+Private room,Greenwich,2,50.66
+Entire home/apt,Barnet,3,118.09
+Entire home/apt,Kensington and Chelsea,5,365.83
+Private room,Newham,3,83.77
+Private room,Camden,5,97.27
+Entire home/apt,Westminster,7,434.59
+Entire home/apt,Hammersmith and Fulham,7,286.02
+Entire home/apt,Westminster,5,482.73
+Private room,Hackney,3,78.33
+Entire home/apt,Hackney,3,110.69
+Entire home/apt,Southwark,5,168.99
+Private room,Hammersmith and Fulham,3,92.07
+Entire home/apt,Kensington and Chelsea,6,270.12
+Entire home/apt,Lambeth,6,182.42
+Entire home/apt,Hackney,3,162.53
+Private room,Barnet,2,84.99
+Entire home/apt,Kensington and Chelsea,3,187.97
+Entire home/apt,Newham,3,162.87
+Private room,Enfield,2,72.97
+Entire home/apt,Kensington and Chelsea,6,268.77
+Entire home/apt,Hillingdon,7,193.62
+Entire home/apt,Westminster,7,227.3
+Entire home/apt,Kensington and Chelsea,7,335.25
+Entire home/apt,Westminster,6,460.54
+Entire home/apt,Lambeth,3,215.1
+Entire home/apt,Camden,9,199.66
+Private room,Tower Hamlets,3,85.02
+Entire home/apt,Wandsworth,5,372.16
+Private room,Bexley,2,53.49
+Private room,Wandsworth,3,114.29
+Entire home/apt,Brent,3,154.56
+Entire home/apt,Barnet,5,208.17
+Entire home/apt,Camden,3,173.57
+Private room,Hackney,3,99.54
+Private room,Lewisham,3,73.72
+Entire home/apt,Southwark,7,224.61
+Entire home/apt,Kensington and Chelsea,4,269.71
+Entire home/apt,Ealing,3,138.6
+Entire home/apt,Wandsworth,4,192.48
+Entire home/apt,Westminster,3,214.21
+Entire home/apt,Hounslow,3,134.18
+Private room,Redbridge,2,71.06
+Entire home/apt,Wandsworth,3,179.88
+Entire home/apt,Tower Hamlets,3,164.23
+Entire home/apt,Kensington and Chelsea,5,243.75
+Entire home/apt,Southwark,3,155.95
+Entire home/apt,Redbridge,5,198.84
+Entire home/apt,Westminster,8,438.57
+Entire home/apt,Kensington and Chelsea,9,351.58
+Entire home/apt,Wandsworth,9,439.44
+Entire home/apt,Ealing,3,146.54
+Entire home/apt,Enfield,2,135.13
+Entire home/apt,Wandsworth,6,288.15
+Entire home/apt,Islington,3,131.34
+Private room,Ealing,3,93.68
+Entire home/apt,Westminster,5,447.29
+Entire home/apt,Lambeth,3,147.88
+Entire home/apt,Hackney,7,262.14
+Entire home/apt,Wandsworth,4,219.47
+Entire home/apt,Westminster,5,257.07
+Entire home/apt,Hammersmith and Fulham,3,144.21
+Private room,Camden,4,101.05
+Private room,Lambeth,2,88.28
+Private room,Hillingdon,2,60.97
+Entire home/apt,Westminster,5,380.94
+Private room,Waltham Forest,3,97.08
+Private room,Hackney,5,110.59
+Entire home/apt,Kensington and Chelsea,4,257.38
+Entire home/apt,Islington,3,154.86
+Entire home/apt,Tower Hamlets,6,200.66
+Entire home/apt,Southwark,5,214.83
+Entire home/apt,Tower Hamlets,6,238.04
+Entire home/apt,Camden,7,366.72
+Private room,Southwark,3,109.14
+Entire home/apt,Kensington and Chelsea,3,207.25
+Entire home/apt,Brent,5,162.45
+Entire home/apt,Sutton,8,298.17
+Entire home/apt,Westminster,6,522.67
+Entire home/apt,Enfield,3,107.74
+Entire home/apt,Wandsworth,7,236.14
+Private room,Croydon,3,84.72
+Private room,Ealing,2,86.5
+Private room,Waltham Forest,2,71.38
+Entire home/apt,Croydon,4,143.02
+Entire home/apt,Kensington and Chelsea,3,206.1
+Entire home/apt,Merton,5,175.28
+Entire home/apt,Lambeth,7,234.34
+Entire home/apt,Kensington and Chelsea,3,192.26
+Entire home/apt,Tower Hamlets,8,210.02
+Entire home/apt,Islington,3,185.0
+Private room,Waltham Forest,2,70.52
+Private room,Lambeth,3,83.33
+Private room,Tower Hamlets,3,89.21
+Entire home/apt,Hackney,7,274.88
+Entire home/apt,Hammersmith and Fulham,11,572.38
+Private room,Southwark,2,114.99
+Entire home/apt,Hammersmith and Fulham,6,394.38
+Entire home/apt,Tower Hamlets,9,261.52
+Private room,Ealing,5,129.03
+Entire home/apt,Southwark,3,164.29
+Private room,Haringey,3,93.53
+Entire home/apt,Barnet,3,101.69
+Entire home/apt,Lewisham,9,245.55
+Entire home/apt,Croydon,7,183.16
+Entire home/apt,Harrow,6,240.37
+Entire home/apt,Southwark,5,299.39
+Private room,Havering,3,71.0
+Entire home/apt,Haringey,8,222.2
+Entire home/apt,Greenwich,5,191.37
+Entire home/apt,Tower Hamlets,5,191.28
+Entire home/apt,Hackney,7,422.25
+Entire home/apt,Westminster,7,514.73
+Private room,Wandsworth,2,111.13
+Entire home/apt,Westminster,7,546.99
+Private room,Bromley,3,79.66
+Private room,Hounslow,3,77.1
+Private room,Greenwich,2,65.28
+Private room,Hillingdon,2,59.53
+Entire home/apt,Hackney,4,209.99
+Entire home/apt,Tower Hamlets,3,172.68
+Private room,Ealing,3,93.47
+Entire home/apt,Newham,5,247.06
+Entire home/apt,Hammersmith and Fulham,3,193.58
+Entire home/apt,Westminster,4,315.28
+Entire home/apt,Lambeth,5,290.93
+Private room,Southwark,3,110.18
+Entire home/apt,Ealing,9,250.52
+Entire home/apt,Southwark,3,120.25
+Private room,Islington,2,95.52
+Entire home/apt,Westminster,6,468.02
+Private room,Hammersmith and Fulham,3,103.84
+Private room,Islington,3,117.78
+Entire home/apt,Southwark,3,197.46
+Private room,Wandsworth,3,101.37
+Entire home/apt,Westminster,7,585.47
+Entire home/apt,Kensington and Chelsea,3,176.27
+Entire home/apt,Hackney,3,132.75
+Private room,Haringey,3,100.43
+Entire home/apt,Hackney,4,191.63
+Private room,Southwark,3,91.64
+Entire home/apt,Kensington and Chelsea,3,264.17
+Entire home/apt,Barnet,5,151.36
+Entire home/apt,Islington,3,179.25
+Private room,Newham,2,74.06
+Entire home/apt,Wandsworth,5,249.81
+Entire home/apt,Lewisham,3,106.69
+Private room,Waltham Forest,9,177.1
+Private room,Redbridge,2,73.56
+Entire home/apt,Hammersmith and Fulham,8,465.59
+Entire home/apt,Kingston upon Thames,3,158.12
+Private room,Brent,3,96.18
+Entire home/apt,Westminster,7,389.85
+Entire home/apt,Harrow,3,112.9
+Entire home/apt,Camden,5,247.54
+Entire home/apt,Kensington and Chelsea,5,251.2
+Private room,Hammersmith and Fulham,3,101.99
+Entire home/apt,Haringey,5,139.65
+Private room,Ealing,2,70.73
+Entire home/apt,Tower Hamlets,3,158.98
+Entire home/apt,Southwark,3,125.37
+Entire home/apt,Hammersmith and Fulham,5,514.67
+Private room,Redbridge,3,94.92
+Entire home/apt,Southwark,3,138.94
+Private room,Tower Hamlets,3,76.54
+Entire home/apt,Haringey,3,134.28
+Entire home/apt,Tower Hamlets,5,211.18
+Entire home/apt,Hackney,3,178.59
+Entire home/apt,Tower Hamlets,6,298.83
+Private room,Brent,6,105.08
+Entire home/apt,Camden,7,245.55
+Private room,Islington,4,124.48
+Private room,Camden,3,91.12
+Entire home/apt,Greenwich,5,152.78
+Entire home/apt,Westminster,3,189.04
+Private room,Ealing,2,55.08
+Entire home/apt,Merton,11,477.47
+Private room,Merton,2,83.33
+Entire home/apt,Lambeth,5,255.38
+Entire home/apt,Kensington and Chelsea,6,298.93
+Entire home/apt,Kensington and Chelsea,3,227.94
+Entire home/apt,Westminster,7,339.85
+Entire home/apt,Westminster,5,318.26
+Entire home/apt,Kensington and Chelsea,6,388.84
+Entire home/apt,Westminster,3,263.72
+Private room,Harrow,3,70.48
+Private room,Haringey,3,95.77
+Entire home/apt,Barnet,6,185.81
+Private room,Brent,5,93.08
+Entire home/apt,Enfield,7,146.34
+Entire home/apt,Kensington and Chelsea,3,326.35
+Shared room,Kensington and Chelsea,2,98.48
+Entire home/apt,Islington,4,207.28
+Entire home/apt,Camden,7,253.14
+Private room,Hammersmith and Fulham,3,100.58
+Entire home/apt,Westminster,3,156.15
+Entire home/apt,Haringey,5,178.91
+Entire home/apt,Hammersmith and Fulham,4,254.51
+Entire home/apt,Camden,7,504.37
+Private room,Greenwich,3,79.01
+Private room,Barnet,3,88.76
+Entire home/apt,Tower Hamlets,5,222.55
+Entire home/apt,Kensington and Chelsea,4,226.1
+Entire home/apt,Croydon,3,93.15
+Entire home/apt,City of London,6,324.53
+Entire home/apt,Barnet,4,132.51
+Shared room,Lewisham,4,75.97
+Entire home/apt,Tower Hamlets,5,204.76
+Entire home/apt,Kensington and Chelsea,7,569.49
+Entire home/apt,Croydon,3,125.07
+Private room,Merton,3,85.73
+Entire home/apt,Westminster,5,225.73
+Entire home/apt,Camden,5,180.29
+Entire home/apt,Camden,3,133.09
+Entire home/apt,Westminster,5,299.0
+Entire home/apt,Redbridge,17,494.72
+Private room,Lambeth,2,61.65
+Entire home/apt,Westminster,3,161.73
+Private room,Waltham Forest,3,91.69
+Private room,Greenwich,2,69.1
+Entire home/apt,Newham,8,255.65
+Entire home/apt,Lambeth,6,296.01
+Entire home/apt,Barnet,7,380.49
+Entire home/apt,Newham,5,184.16
+Entire home/apt,Southwark,3,124.03
+Entire home/apt,Hackney,3,176.88
+Private room,Hillingdon,2,60.81
+Entire home/apt,Lambeth,3,151.26
+Entire home/apt,Barnet,7,253.49
+Entire home/apt,Lewisham,3,106.63
+Private room,Brent,2,84.05
+Entire home/apt,Hackney,7,217.04
+Entire home/apt,Hammersmith and Fulham,3,154.0
+Entire home/apt,Ealing,11,315.43
+Entire home/apt,Ealing,3,137.73
+Entire home/apt,Westminster,7,496.78
+Entire home/apt,Westminster,6,278.12
+Entire home/apt,Lambeth,5,248.64
+Entire home/apt,Westminster,4,271.37
+Entire home/apt,Camden,9,519.66
+Private room,Lewisham,3,74.4
+Entire home/apt,Barnet,3,108.27
+Private room,Lambeth,2,78.58
+Entire home/apt,Barnet,3,123.18
+Entire home/apt,Southwark,3,198.17
+Entire home/apt,Hammersmith and Fulham,5,238.33
+Private room,Brent,8,147.34
+Entire home/apt,Westminster,4,241.5
+Entire home/apt,Wandsworth,5,330.32
+Entire home/apt,Kensington and Chelsea,5,273.33
+Entire home/apt,Westminster,5,215.47
+Entire home/apt,Redbridge,10,223.21
+Entire home/apt,Kensington and Chelsea,3,242.66
+Entire home/apt,Hackney,6,323.64
+Entire home/apt,Hackney,6,219.88
+Entire home/apt,Kensington and Chelsea,5,342.07
+Private room,Haringey,2,82.62
+Entire home/apt,Waltham Forest,3,124.38
+Entire home/apt,Kensington and Chelsea,5,294.1
+Private room,Hammersmith and Fulham,3,96.81
+Entire home/apt,Lambeth,7,323.55
+Entire home/apt,Kensington and Chelsea,7,528.59
+Entire home/apt,Kensington and Chelsea,7,335.56
+Entire home/apt,Southwark,6,324.41
+Private room,Westminster,3,122.77
+Entire home/apt,Lambeth,9,243.89
+Private room,Wandsworth,2,90.13
+Entire home/apt,Brent,5,250.01
+Private room,Croydon,3,88.65
+Private room,Southwark,6,98.43
+Private room,Newham,5,118.89
+Private room,Kingston upon Thames,3,72.63
+Private room,Brent,3,85.2
+Private room,Greenwich,2,63.33
+Entire home/apt,Brent,5,170.29
+Entire home/apt,Bromley,3,86.05
+Private room,Lewisham,3,81.97
+Entire home/apt,Wandsworth,5,301.3
+Entire home/apt,Wandsworth,5,179.48
+Entire home/apt,Hackney,5,208.11
+Private room,Lambeth,2,76.06
+Entire home/apt,Wandsworth,5,243.67
+Entire home/apt,Kensington and Chelsea,3,222.49
+Entire home/apt,Tower Hamlets,5,256.81
+Entire home/apt,Kensington and Chelsea,5,240.12
+Entire home/apt,Harrow,3,107.9
+Entire home/apt,Camden,5,267.76
+Private room,Hammersmith and Fulham,3,104.94
+Entire home/apt,Southwark,5,135.79
+Private room,Waltham Forest,3,89.93
+Entire home/apt,Bromley,6,141.0
+Entire home/apt,Hounslow,3,126.84
+Entire home/apt,Westminster,3,179.33
+Entire home/apt,Lambeth,5,273.32
+Private room,Wandsworth,3,104.84
+Entire home/apt,Westminster,8,270.6
+Entire home/apt,Hammersmith and Fulham,5,246.22
+Private room,Brent,5,108.03
+Entire home/apt,Ealing,4,394.61
+Entire home/apt,Wandsworth,3,176.12
+Entire home/apt,Kensington and Chelsea,9,529.18
+Entire home/apt,Westminster,7,623.51
+Entire home/apt,Brent,4,281.76
+Entire home/apt,Croydon,7,131.26
+Entire home/apt,Kensington and Chelsea,5,422.64
+Entire home/apt,Southwark,3,196.83
+Entire home/apt,Tower Hamlets,3,171.57
+Entire home/apt,Islington,5,335.48
+Entire home/apt,Westminster,11,626.42
+Entire home/apt,Camden,7,303.77
+Entire home/apt,Bromley,11,299.05
+Entire home/apt,Westminster,5,238.08
+Entire home/apt,Tower Hamlets,3,169.2
+Private room,Barnet,3,89.81
+Entire home/apt,Westminster,7,613.31
+Private room,Lewisham,3,81.8
+Entire home/apt,Wandsworth,6,313.34
+Entire home/apt,Richmond upon Thames,5,182.6
+Private room,Camden,5,103.94
+Private room,Wandsworth,3,106.76
+Entire home/apt,Kensington and Chelsea,2,143.97
+Entire home/apt,Lambeth,3,135.63
+Entire home/apt,Kensington and Chelsea,5,328.28
+Entire home/apt,Kensington and Chelsea,3,191.59
+Entire home/apt,Wandsworth,3,183.03
+Entire home/apt,Westminster,9,472.5
+Entire home/apt,Westminster,3,185.94
+Private room,Lambeth,2,87.46
+Entire home/apt,Westminster,5,254.3
+Entire home/apt,Hammersmith and Fulham,9,381.68
+Entire home/apt,Tower Hamlets,3,169.71
+Entire home/apt,Barnet,5,214.59
+Entire home/apt,Kensington and Chelsea,4,198.36
+Entire home/apt,Lambeth,5,192.0
+Private room,Tower Hamlets,2,84.76
+Entire home/apt,Tower Hamlets,5,165.59
+Private room,Hammersmith and Fulham,3,98.33
+Entire home/apt,Wandsworth,3,224.35
+Entire home/apt,Tower Hamlets,6,202.79
+Entire home/apt,Ealing,5,180.78
+Entire home/apt,Kensington and Chelsea,6,528.11
+Entire home/apt,Islington,5,261.93
+Entire home/apt,Lambeth,11,506.21
+Entire home/apt,Westminster,4,175.49
+Entire home/apt,Kensington and Chelsea,5,194.05
+Entire home/apt,Lambeth,5,329.53
+Entire home/apt,Westminster,5,252.69
+Entire home/apt,Haringey,5,236.48
+Entire home/apt,Lambeth,7,309.61
+Entire home/apt,Kensington and Chelsea,7,272.23
+Entire home/apt,Hackney,3,122.1
+Private room,Hackney,6,185.77
+Entire home/apt,Wandsworth,3,140.24
+Entire home/apt,Hammersmith and Fulham,5,230.96
+Private room,Tower Hamlets,3,79.89
+Private room,Wandsworth,2,87.0
+Entire home/apt,Islington,5,147.0
+Entire home/apt,Barnet,10,287.04
+Entire home/apt,Hackney,3,166.8
+Entire home/apt,Hillingdon,3,123.11
+Entire home/apt,Newham,5,253.32
+Entire home/apt,Camden,3,214.22
+Entire home/apt,Kensington and Chelsea,7,435.96
+Private room,Wandsworth,3,108.34
+Entire home/apt,Kensington and Chelsea,3,239.94
+Private room,Islington,3,99.21
+Entire home/apt,Bromley,11,330.77
+Entire home/apt,Tower Hamlets,7,295.78
+Private room,Waltham Forest,3,96.93
+Private room,Islington,5,129.11
+Private room,Kensington and Chelsea,3,107.91
+Private room,Sutton,3,76.86
+Private room,Lambeth,3,82.68
+Entire home/apt,Hounslow,3,119.85
+Entire home/apt,Kensington and Chelsea,3,241.6
+Private room,Haringey,3,85.11
+Private room,Wandsworth,2,89.85
+Entire home/apt,Kensington and Chelsea,9,664.0
+Entire home/apt,Kensington and Chelsea,4,273.75
+Private room,Brent,2,74.81
+Entire home/apt,Southwark,6,207.95
+Entire home/apt,Kensington and Chelsea,3,232.79
+Private room,Kensington and Chelsea,2,141.52
+Entire home/apt,Hackney,3,168.6
+Entire home/apt,Hillingdon,5,136.95
+Private room,Hillingdon,2,66.1
+Entire home/apt,Hounslow,5,241.72
+Entire home/apt,Southwark,5,221.42
+Entire home/apt,Greenwich,5,186.97
+Entire home/apt,Southwark,9,350.3
+Private room,Greenwich,2,64.78
+Entire home/apt,Tower Hamlets,5,273.77
+Entire home/apt,Haringey,3,133.43
+Private room,Sutton,3,80.97
+Private room,Newham,3,85.01
+Entire home/apt,Tower Hamlets,4,204.83
+Private room,Hammersmith and Fulham,3,103.84
+Private room,City of London,3,204.31
+Entire home/apt,Waltham Forest,4,160.19
+Entire home/apt,Kensington and Chelsea,3,213.29
+Private room,Southwark,4,115.69
+Entire home/apt,Islington,7,413.27
+Private room,Newham,3,91.64
+Private room,Camden,3,78.86
+Entire home/apt,Lewisham,8,307.57
+Entire home/apt,Hillingdon,6,207.48
+Entire home/apt,Merton,10,367.28
+Entire home/apt,Hackney,4,258.59
+Entire home/apt,Newham,7,283.43
+Entire home/apt,Greenwich,3,139.06
+Entire home/apt,Tower Hamlets,3,202.04
+Entire home/apt,Westminster,7,343.92
+Private room,Westminster,2,174.42
+Entire home/apt,Southwark,5,179.8
+Entire home/apt,Bromley,3,112.92
+Entire home/apt,Barnet,13,297.96
+Entire home/apt,Kensington and Chelsea,7,569.72
+Private room,Barking and Dagenham,5,101.45
+Entire home/apt,Lambeth,3,143.76
+Entire home/apt,Hammersmith and Fulham,5,200.57
+Entire home/apt,Bromley,4,121.92
+Entire home/apt,Islington,7,350.3
+Entire home/apt,Hammersmith and Fulham,7,267.67
+Entire home/apt,Lambeth,3,206.25
+Private room,Hillingdon,2,62.84
+Entire home/apt,Kensington and Chelsea,4,213.43
+Entire home/apt,Kensington and Chelsea,3,227.88
+Entire home/apt,Westminster,3,205.71
+Entire home/apt,Camden,3,184.97
+Entire home/apt,Hackney,5,182.81
+Entire home/apt,Islington,5,242.68
+Entire home/apt,Tower Hamlets,3,166.75
+Entire home/apt,Barnet,9,296.63
+Entire home/apt,Redbridge,3,133.28
+Entire home/apt,Islington,3,169.74
+Entire home/apt,Newham,7,185.19
+Entire home/apt,Hounslow,3,136.06
+Private room,Lambeth,3,73.74
+Entire home/apt,Camden,9,416.0
+Entire home/apt,Southwark,4,134.0
+Entire home/apt,Lewisham,3,121.18
+Private room,Harrow,2,50.37
+Entire home/apt,Westminster,7,405.87
+Private room,Wandsworth,3,108.76
+Entire home/apt,Richmond upon Thames,3,177.1
+Entire home/apt,Redbridge,11,306.28
