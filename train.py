@@ -52,7 +52,7 @@ def prepare_data(df):
     return X, y, num_cols, cat_cols
 
 
-def build_pipeline(num_cols, cat_cols):
+def build_pipeline(num_cols, cat_cols, iterations=1000, learning_rate=0.05, depth=6):
     preprocess = ColumnTransformer(
         [
             ("num", SimpleImputer(strategy="median"), num_cols),
@@ -63,9 +63,9 @@ def build_pipeline(num_cols, cat_cols):
 
     regressor = TransformedTargetRegressor(
         regressor=CatBoostRegressor(
-            iterations=1000,
-            learning_rate=0.05,
-            depth=6,
+            iterations=iterations,
+            learning_rate=learning_rate,
+            depth=depth,
             random_seed=42,
             verbose=200,
         ),
